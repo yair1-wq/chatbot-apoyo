@@ -1,0 +1,274 @@
+{
+  "Chat 1": [
+    {
+      "quien": "yo",
+      "texto": "hola"
+    },
+    {
+      "quien": "bot",
+      "texto": "¡Hola Qué bueno verte por aquí. ¿Cómo va tu día?"
+    },
+    {
+      "quien": "yo",
+      "texto": "mal"
+    },
+    {
+      "quien": "bot",
+      "texto": "Eso desgasta bastante. A veces ayuda dejar el celular un rato antes de acostarse y tomar algo tibio. ¿Qué sueles hacer antes de dormir?"
+    },
+    {
+      "quien": "yo",
+      "texto": "nada, solo usar el celular"
+    },
+    {
+      "quien": "bot",
+      "texto": "A veces el cuerpo y la mente piden una pausa. No hace falta hacer mucho. ¿Qué fue lo último que hiciste que te dio aunque sea un poquito de gusto?"
+    },
+    {
+      "quien": "yo",
+      "texto": "sabes lo que es un cine?"
+    },
+    {
+      "quien": "bot",
+      "texto": "Gracias por escribirme. ¿Cómo ha estado tu día en general?"
+    },
+    {
+      "quien": "yo",
+      "texto": "sabes lo que es un tren"
+    },
+    {
+      "quien": "bot",
+      "texto": "Como te comentaba hace un momento, a veces nuestra mente nos miente y nos hace creer que no valemos. pero vales mucho. ¿qué fue lo que pasó para que te sientas así?"
+    },
+    {
+      "quien": "yo",
+      "texto": "sabes lo que es un manzana?"
+    },
+    {
+      "quien": "bot",
+      "texto": "No estoy seguro de haberte entendido bien. ¿Me lo cuentas con otras palabras?"
+    },
+    {
+      "quien": "yo",
+      "texto": "sabes lo que es una manzana"
+    },
+    {
+      "quien": "bot",
+      "texto": "La música es un refugio increíble. ¿Qué tipo de música te gusta escuchar cuando estás así?"
+    },
+    {
+      "quien": "yo",
+      "texto": "sabes lo que es un gato?"
+    },
+    {
+      "quien": "bot",
+      "texto": "Te leo. Cuéntame un poquito más, sin apuro."
+    },
+    {
+      "quien": "yo",
+      "texto": "sabes lo que es un cine?"
+    },
+    {
+      "quien": "bot",
+      "texto": "Gracias por escribirme. ¿Cómo ha estado tu día en general?"
+    },
+    {
+      "quien": "yo",
+      "texto": "me siento triste"
+    },
+    {
+      "quien": "bot",
+      "texto": "Como te comentaba hace un momento, gracias por confiar en mí. lo que sientes es válido y no tienes que explicarlo todo de golpe. ¿quieres contarme un poco, o prefieres que hablemos de algo más tranquilo?"
+    },
+    {
+      "quien": "yo",
+      "texto": "es que siento que es dificil vivir"
+    },
+    {
+      "quien": "bot",
+      "texto": "Eso pesa, y es más común de lo que parece, incluso entre personas que están rodeadas de gente. Aquí estoy para conversar. ¿Hay alguien con quien te sientas a gusto, aunque sea un poquito?"
+    },
+    {
+      "quien": "yo",
+      "texto": "a veces converso con mis padres"
+    },
+    {
+      "quien": "bot",
+      "texto": "Como te comentaba hace un momento, los problemas en casa se sienten más porque es el lugar donde uno quiere estar tranquilo. gracias por contármelo. ¿quieres seguir hablando de eso o salimos a airearnos con otro tema?"
+    },
+    {
+      "quien": "yo",
+      "texto": "sabes lo que es una casa?"
+    },
+    {
+      "quien": "bot",
+      "texto": "Gracias por escribirme. ¿Cómo ha estado tu día en general?"
+    }
+  ],
+  "Chat 2": [
+    {
+      "quien": "yo",
+      "texto": "las peliculas de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "No estoy seguro de haberte entendido bien. ¿Me lo cuentas con otras palabras?"
+    },
+    {
+      "quien": "yo",
+      "texto": "las peliculas de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "Aquí estoy para escucharte. Si quieres, podemos hablar de algo más ligero, como tu música o tu comida favorita."
+    },
+    {
+      "quien": "yo",
+      "texto": "las canciones de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "Aquí estoy para escucharte. Si quieres, podemos hablar de algo más ligero, como tu música o tu comida favorita."
+    },
+    {
+      "quien": "yo",
+      "texto": "las canciones de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "Te leo. Cuéntame un poquito más, sin apuro."
+    },
+    {
+      "quien": "yo",
+      "texto": "las canciones de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "Te leo. Cuéntame un poquito más, sin apuro."
+    },
+    {
+      "quien": "yo",
+      "texto": "las canciones de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "No estoy seguro de haberte entendido bien. ¿Me lo cuentas con otras palabras?"
+    }
+  ],
+  "Chat 3": [
+    {
+      "quien": "yo",
+      "texto": "las canciones de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "Te leo. Cuéntame un poquito más, sin apuro."
+    },
+    {
+      "quien": "yo",
+      "texto": "las canciones de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "Te leo. Cuéntame un poquito más, sin apuro."
+    },
+    {
+      "quien": "yo",
+      "texto": "las canciones de antes eran mejores"
+    },
+    {
+      "quien": "bot",
+      "texto": "Entiendo, ¿así que te gusta o te interesa Canciones? Cuéntame un poco más."
+    },
+    {
+      "quien": "yo",
+      "texto": "los hospitales son lugares muy tranquilos"
+    },
+    {
+      "quien": "bot",
+      "texto": "Te leo. Cuéntame un poquito más, sin apuro."
+    },
+    {
+      "quien": "yo",
+      "texto": "me quiero suicidar "
+    },
+    {
+      "quien": "bot",
+      "texto": "A veces el cuerpo y la mente piden una pausa. No hace falta hacer mucho. ¿Qué fue lo último que hiciste que te dio aunque sea un poquito de gusto?"
+    },
+    {
+      "quien": "yo",
+      "texto": "me quiero suicidar "
+    },
+    {
+      "quien": "bot",
+      "texto": "Por favor, no estás solo/a. Lo que sientes es muy importante, pero no tienes que enfrentarlo sin ayuda. A veces la mente nos engaña y nos hace creer que no hay salida, pero siempre hay personas dispuestas a escucharte. Tu vida es valiosa. ¿Quieres contarme qué es lo que te tiene así?"
+    },
+    {
+      "quien": "yo",
+      "texto": "quiero cortarme"
+    },
+    {
+      "quien": "bot",
+      "texto": "Por favor, no estás solo/a. Lo que sientes es muy importante, pero no tienes que enfrentarlo sin ayuda. A veces la mente nos engaña y nos hace creer que no hay salida, pero siempre hay personas dispuestas a escucharte. Tu vida es valiosa. ¿Quieres contarme qué es lo que te tiene así?"
+    },
+    {
+      "quien": "yo",
+      "texto": "quiero matarme "
+    },
+    {
+      "quien": "bot",
+      "texto": "Te escucho y te creo. El dolor que sientes es real, pero no es para siempre. No tienes que enfrentar esto solo/a. Tu vida tiene valor, incluso si ahora no lo veas. ¿Qué te ha llevado a sentirte así hoy?"
+    },
+    {
+      "quien": "yo",
+      "texto": "quiero matarme"
+    },
+    {
+      "quien": "bot",
+      "texto": "Por favor, no estás solo/a. Lo que sientes es muy importante, pero no tienes que enfrentarlo sin ayuda. Tu vida es valiosa y hay personas dispuestas a escucharte. ¿Quieres contarme qué te tiene así?"
+    },
+    {
+      "quien": "yo",
+      "texto": "quiero matarme "
+    },
+    {
+      "quien": "bot",
+      "texto": "Me preocupa mucho lo que me dices. Mereces estar bien y sentirte en paz. A veces necesitamos una mano para salir de la oscuridad. Por favor, busca ayuda profesional, no tienes que cargar con esto solo/a. ¿Quieres contarme más?"
+    }
+  ],
+  "Chat 4": [
+    {
+      "quien": "yo",
+      "texto": "me quiero matar"
+    },
+    {
+      "quien": "bot",
+      "texto": "A veces el cuerpo y la mente piden una pausa. No hace falta hacer mucho. ¿Qué fue lo último que hiciste que te dio aunque sea un poquito de gusto?"
+    },
+    {
+      "quien": "yo",
+      "texto": "me quiero matar"
+    },
+    {
+      "quien": "bot",
+      "texto": "A veces el cuerpo y la mente piden una pausa. No hace falta hacer mucho. ¿Qué fue lo último que hiciste que te dio aunque sea un poquito de gusto?"
+    },
+    {
+      "quien": "yo",
+      "texto": "quiero matarme"
+    },
+    {
+      "quien": "bot",
+      "texto": "Gracias por confiarme esto. Quiero que sepas que no estás solo/a en este momento. Es normal sentirse abrumado, pero por favor, no tomes decisiones impulsivas. ¿Hay alguien con quien puedas hablar ahora mismo?"
+    },
+    {
+      "quien": "yo",
+      "texto": "me quiero matar"
+    },
+    {
+      "quien": "bot",
+      "texto": "Siento mucho que estés pasando por este dolor tan grande. A veces la mente nos engaña y nos hace creer que no hay salida, pero siempre hay una luz. Aquí estoy para escucharte sin juzgar. ¿Qué está pasando?"
+    }
+  ]
+}

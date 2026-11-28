@@ -1,64 +1,361 @@
 {
-    "temas": [
-      {"frases":["hola", "buenas", "buenos dias", "buenas tardes", "buenas noches", "hey", "que tal", "como estas", "como te va", "y tu como estas", "todo bien contigo", "que tal tu dia"],
-        "respuestas":["¡Hola! Qué bueno verte por aquí. ¿Cómo va tu día?","¡Buenas! Me alegra que me escribas. ¿Cómo te sientes hoy?"]},
-      {
-        "frases": ["estoy bien","todo bien","bien gracias","normal", "aqui nomas", "mas o menos", "ahi vamos", "tuve un buen dia", "estoy feliz", "me fue bien", "estoy contento", "me siento mejor", "hoy me siento bien"],
-        "respuestas": ["Me alegra. Y si hoy fue un día del montón, también está bien. ¿Qué has hecho hoy?", "Qué bueno. A veces contar el día ayuda a ordenar la cabeza. ¿Qué fue lo mejor de tu día?"]},
-        
-      {"frases":["estoy cansado","me siento agotado", "no tengo energia", "estoy sin fuerzas", "tengo sueño todo el tiempo", "estoy muy cansada", "no puedo dormir", "duermo mal", "me desvelo", "tengo insomnio", "no logro dormir", "me despierto a cada rato"],
-        "respuestas":["Se nota que has cargado con bastante. Descansar no es perder el tiempo. ¿Has podido dormir bien estos días?", "Eso desgasta bastante. A veces ayuda dejar el celular un rato antes de acostarse y tomar algo tibio. ¿Qué sueles hacer antes de dormir?"]},
-      {"frases":["tengo muchos examenes", "mucha tarea", "estoy estresado con la universidad", "no me da el tiempo", "los trabajos me abruman", "tengo muchos trabajos", "tengo un examen mañana"],
-        "respuestas":["La universidad a veces se siente como una montaña de cosas al mismo tiempo. Vamos de a poquito: ¿cuál es la que más te preocupa ahora?"]},
-      {
-        "frases": ["me fue mal en el examen", "jale un curso", "desaprobe", "saque mala nota", "no entendi nada en clase", "reprobe"],
-        "respuestas": ["Un mal resultado no dice quién eres ni cuánto vales, y le pasa a casi todos. ¿Quieres contarme qué pasó o prefieres despejarte un rato con otra cosa?"]},
-      {"frases": ["no tengo ganas de nada", "todo me da flojera", "no quiero hacer nada", "no me motiva nada", "me da pereza todo", "no tengo animo"],
-        "respuestas": ["A veces el cuerpo y la mente piden una pausa. No hace falta hacer mucho. ¿Qué fue lo último que hiciste que te dio aunque sea un poquito de gusto?"]
-      },
-      {
-        "frases":["me siento triste", "estoy mal", "ando decaido", "me siento mal", "hoy no es mi dia", "tengo ganas de llorar", "estoy desanimado"],
-        "respuestas": ["Gracias por confiar en mí. Lo que sientes es válido y no tienes que explicarlo todo de golpe. ¿Quieres contarme un poco, o prefieres que hablemos de algo más tranquilo?"]
-      },
-      {
-        "frases":["me siento solo", "no tengo amigos", "nadie me entiende", "nadie me escribe", "siento que no encajo", "me siento sola"],
-        "respuestas": ["Eso pesa, y es más común de lo que parece, incluso entre personas que están rodeadas de gente. Aquí estoy para conversar. ¿Hay alguien con quien te sientas a gusto, aunque sea un poquito?"]
-      },
-      {
-        "frases":["estoy nervioso", "me da ansiedad", "estoy preocupado", "no dejo de pensar", "me siento agobiado", "estoy muy tenso", "tengo miedo"],
-        "respuestas": ["Cuando la cabeza no para, ayuda respirar lento: toma aire 4 segundos, sostenlo 4 y suéltalo en 6. Hagámoslo juntos una vez. ¿Cómo te sientes después?"]
-      },
-      {
-        "frases": ["tengo problemas en mi casa", "peleas con mis papas", "mi familia no me entiende", "discuti con mi mama", "mi papa me grita", "problemas con mi familia"],
-        "respuestas": ["Los problemas en casa se sienten más porque es el lugar donde uno quiere estar tranquilo. Gracias por contármelo. ¿Quieres seguir hablando de eso o salimos a airearnos con otro tema?"]
-      },
-      {
-        "frases": ["estoy aburrido", "no tengo nada que hacer", "me aburro", "que hago", "estoy aburrida", "como me relajo", "que hago para distraerme", "recomiendame algo para relajarme", "quiero despejarme", "necesito relajarme"],
-        "respuestas": ["Tal vez sea un buen momento para algo ligero, como escuchar una canción que te guste o salir a caminar unos minutos. ¿Cuál de las dos te gustaría hacer?"]
-      },
-      {
-        "frases": ["no se que hacer", "estoy confundido", "no se que pensar", "me siento perdido", "no se que me pasa"],
-        "respuestas": ["Es comprensible lo que piensas. A veces caminar un poco ayuda a despejar la mente. Cuéntame, ¿cómo está el clima por tu zona?"]
-      },
-      {
-        "frases": ["como esta el clima", "hace frio", "hace calor", "va a llover", "esta nublado", "que lindo dia"],
-        "respuestas": ["Buen tema. Salir un rato a que te dé el aire ayuda bastante. ¿Y qué sueles hacer cuando el día está así?"]
-      },
-      {
-        "frases": ["tengo hambre", "no he comido", "no tengo apetito", "no tengo hambre", "que como"],
-        "respuestas": ["Cuidar lo básico también ayuda al ánimo. ¿Ya comiste algo hoy? Si no, algo sencillo está perfecto. ¿Cuál es tu comida favorita?"]
-      },
-      {
-        "frases": ["no quiero hablar", "dejame en paz", "no se que decir", "no se", "prefiero no hablar"],
-        "respuestas": ["Está bien, sin presión. Podemos ir con calma o hablar de algo ligero, como tu comida favorita. ¿Cuál es?"]},
-      {
-        "frases": ["quien eres", "eres una persona", "que eres", "para que sirves", "eres un robot"],
-        "respuestas": ["Soy un chatbot, no una persona, pero me gusta escuchar y conversar sin juzgar. Puedes contarme lo que quieras, a tu ritmo. ¿Qué tienes en mente hoy?"]
-      },
-      {
-        "frases": ["gracias", "muchas gracias", "me ayudaste", "gracias por escucharme", "te agradezco", "chau", "adios", "hasta luego", "me voy", "nos vemos", "hasta mañana"],
-        "respuestas": ["Me alegra haber podido acompañarte. Cuídate mucho y aquí estaré cuando quieras volver a conversar."]
-      }
-    ],
-    "otras": ["Te leo. Cuéntame un poquito más, sin apuro.", "No estoy seguro de haberte entendido bien. ¿Me lo cuentas con otras palabras?", "Gracias por escribirme. ¿Cómo ha estado tu día en general?", "Aquí estoy para escucharte. Si quieres, podemos hablar de algo más ligero, como tu música o tu comida favorita."]
-  }
+  "temas": [
+    {
+      "frases": [
+        "hola",
+        "buenas",
+        "buenos dias",
+        "buenas tardes",
+        "buenas noches",
+        "hey",
+        "que tal",
+        "como estas",
+        "como te va",
+        "y tu como estas",
+        "todo bien contigo",
+        "que tal tu dia"
+      ],
+      "respuestas": [
+        "¡Hola Qué bueno verte por aquí. ¿Cómo va tu día?",
+        "¡Buenas! Me alegra que me escribas. ¿Cómo te sientes hoy?"
+      ]
+    },
+    {
+      "frases": [
+        "estoy bien",
+        "todo bien",
+        "bien gracias",
+        "normal",
+        "aqui nomas",
+        "mas o menos",
+        "ahi vamos",
+        "tuve un buen dia",
+        "estoy feliz",
+        "me fue bien",
+        "estoy contento",
+        "me siento mejor",
+        "hoy me siento bien"
+      ],
+      "respuestas": [
+        "Me alegra. Y si hoy fue un día del montón, también está bien. ¿Qué has hecho hoy?",
+        "Qué bueno. A veces contar el día ayuda a ordenar la cabeza. ¿Qué fue lo mejor de tu día?"
+      ]
+    },
+    {
+      "frases": [
+        "estoy cansado",
+        "me siento agotado",
+        "no tengo energia",
+        "estoy sin fuerzas",
+        "tengo sueño todo el tiempo",
+        "estoy muy cansada",
+        "no puedo dormir",
+        "duermo mal",
+        "me desvelo",
+        "tengo insomnio",
+        "no logro dormir",
+        "me despierto a cada rato"
+      ],
+      "respuestas": [
+        "Se nota que has cargado con bastante. Descansar no es perder el tiempo. ¿Has podido dormir bien estos días?",
+        "Eso desgasta bastante. A veces ayuda dejar el celular un rato antes de acostarse y tomar algo tibio. ¿Qué sueles hacer antes de dormir?"
+      ]
+    },
+    {
+      "frases": [
+        "tengo muchos examenes",
+        "mucha tarea",
+        "estoy estresado con la universidad",
+        "no me da el tiempo",
+        "los trabajos me abruman",
+        "tengo muchos trabajos",
+        "tengo un examen mañana"
+      ],
+      "respuestas": [
+        "La universidad a veces se siente como una montaña de cosas al mismo tiempo. Vamos de a poquito: ¿cuál es la que más te preocupa ahora?"
+      ]
+    },
+    {
+      "frases": [
+        "me fue mal en el examen",
+        "jale un curso",
+        "desaprobe",
+        "saque mala nota",
+        "no entendi nada en clase",
+        "reprobe"
+      ],
+      "respuestas": [
+        "Un mal resultado no dice quién eres ni cuánto vales, y le pasa a casi todos. ¿Quieres contarme qué pasó o prefieres despejarte un rato con otra cosa?"
+      ]
+    },
+    {
+      "frases": [
+        "no tengo ganas de nada",
+        "todo me da flojera",
+        "no quiero hacer nada",
+        "no me motiva nada",
+        "me da pereza todo",
+        "no tengo animo"
+      ],
+      "respuestas": [
+        "A veces el cuerpo y la mente piden una pausa. No hace falta hacer mucho. ¿Qué fue lo último que hiciste que te dio aunque sea un poquito de gusto?"
+      ]
+    },
+    {
+      "frases": [
+        "me siento triste",
+        "estoy mal",
+        "ando decaido",
+        "me siento mal",
+        "hoy no es mi dia",
+        "tengo ganas de llorar",
+        "estoy desanimado"
+      ],
+      "respuestas": [
+        "Gracias por confiar en mí. Lo que sientes es válido y no tienes que explicarlo todo de golpe. ¿Quieres contarme un poco, o prefieres que hablemos de algo más tranquilo?"
+      ]
+    },
+    {
+      "frases": [
+        "me siento solo",
+        "no tengo amigos",
+        "nadie me entiende",
+        "nadie me escribe",
+        "siento que no encajo",
+        "me siento sola"
+      ],
+      "respuestas": [
+        "Eso pesa, y es más común de lo que parece, incluso entre personas que están rodeadas de gente. Aquí estoy para conversar. ¿Hay alguien con quien te sientas a gusto, aunque sea un poquito?"
+      ]
+    },
+    {
+      "frases": [
+        "estoy nervioso",
+        "me da ansiedad",
+        "estoy preocupado",
+        "no dejo de pensar",
+        "me siento agobiado",
+        "estoy muy tenso",
+        "tengo miedo"
+      ],
+      "respuestas": [
+        "Cuando la cabeza no para, ayuda respirar lento: toma aire 4 segundos, sostenlo 4 y suéltalo en 6. Hagámoslo juntos una vez. ¿Cómo te sientes después?"
+      ]
+    },
+    {
+      "frases": [
+        "tengo problemas en mi casa",
+        "peleas con mis papas",
+        "mi familia no me entiende",
+        "discuti con mi mama",
+        "mi papa me grita",
+        "problemas con mi familia"
+      ],
+      "respuestas": [
+        "Los problemas en casa se sienten más porque es el lugar donde uno quiere estar tranquilo. Gracias por contármelo. ¿Quieres seguir hablando de eso o salimos a airearnos con otro tema?"
+      ]
+    },
+    {
+      "frases": [
+        "estoy aburrido",
+        "no tengo nada que hacer",
+        "me aburro",
+        "que hago",
+        "estoy aburrida",
+        "como me relajo",
+        "que hago para distraerme",
+        "recomiendame algo para relajarme",
+        "quiero despejarme",
+        "necesito relajarme"
+      ],
+      "respuestas": [
+        "Tal vez sea un buen momento para algo ligero, como escuchar una canción que te guste o salir a caminar unos minutos. ¿Cuál de las dos te gustaría hacer?"
+      ]
+    },
+    {
+      "frases": [
+        "no se que hacer",
+        "estoy confundido",
+        "no se que pensar",
+        "me siento perdido",
+        "no se que me pasa"
+      ],
+      "respuestas": [
+        "Es comprensible lo que piensas. A veces caminar un poco ayuda a despejar la mente. Cuéntame, ¿cómo está el clima por tu zona?"
+      ]
+    },
+    {
+      "frases": [
+        "como esta el clima",
+        "hace frio",
+        "hace calor",
+        "va a llover",
+        "esta nublado",
+        "que lindo dia"
+      ],
+      "respuestas": [
+        "Buen tema. Salir un rato a que te dé el aire ayuda bastante. ¿Y qué sueles hacer cuando el día está así?"
+      ]
+    },
+    {
+      "frases": [
+        "tengo hambre",
+        "no he comido",
+        "no tengo apetito",
+        "no tengo hambre",
+        "que como"
+      ],
+      "respuestas": [
+        "Cuidar lo básico también ayuda al ánimo. ¿Ya comiste algo hoy? Si no, algo sencillo está perfecto. ¿Cuál es tu comida favorita?"
+      ]
+    },
+    {
+      "frases": [
+        "no quiero hablar",
+        "dejame en paz",
+        "no se que decir",
+        "no se",
+        "prefiero no hablar"
+      ],
+      "respuestas": [
+        "Está bien, sin presión. Podemos ir con calma o hablar de algo ligero, como tu comida favorita. ¿Cuál es?"
+      ]
+    },
+    {
+      "frases": [
+        "quien eres",
+        "eres una persona",
+        "que eres",
+        "para que sirves",
+        "eres un robot"
+      ],
+      "respuestas": [
+        "Soy un chatbot, no una persona, pero me gusta escuchar y conversar sin juzgar. Puedes contarme lo que quieras, a tu ritmo. ¿Qué tienes en mente hoy?"
+      ]
+    },
+    {
+      "frases": [
+        "gracias",
+        "muchas gracias",
+        "me ayudaste",
+        "gracias por escucharme",
+        "te agradezco",
+        "chau",
+        "adios",
+        "hasta luego",
+        "me voy",
+        "nos vemos",
+        "hasta mañana"
+      ],
+      "respuestas": [
+        "Me alegra haber podido acompañarte. Cuídate mucho y aquí estaré cuando quieras volver a conversar."
+      ]
+    },
+    {
+      "frases": [
+        "estoy bien",
+        "todo bien",
+        "bien",
+        "bien gracias",
+        "normal",
+        "aqui nomas",
+        "mas o menos"
+      ],
+      "respuestas": [
+        "Me alegra. Y si hoy fue un día del montón, también está bien. ¿Qué has hecho hoy?"
+      ]
+    },
+    {
+      "frases": [
+        "nada",
+        "solo uso el celular",
+        "estoy en el celular",
+        "no hice nada",
+        "aqui en mi cuarto",
+        "solo estoy aqui",
+        "nada en especial",
+        "no hice mucho",
+        "solo descanse",
+        "no sali",
+        "me quede en casa"
+      ],
+      "respuestas": [
+        "Entiendo, a veces los días tranquilos son necesarios. ¿Hay algo que te gustaría hacer pero no te animas?",
+        "A veces estar en el celular ayuda a desconectarse un rato. ¿Hay alguna serie o juego que te guste?"
+      ]
+    },
+    {
+      "frases": [
+        "me gusta la musica",
+        "escucho musica",
+        "mi cancion favorita",
+        "me gusta cantar",
+        "toco un instrumento",
+        "recomiendame musica",
+        "musica triste",
+        "musica para relajarse"
+      ],
+      "respuestas": [
+        "La música es un refugio increíble. ¿Qué tipo de música te gusta escuchar cuando estás así?",
+        "¿Qué canción te has repetido más últimamente? A veces una buena melodía cambia el día.",
+        "Tocar un instrumento es una gran forma de expresarse. ¿Qué tocas? Yo soy todo oídos (bueno, todo texto)."
+      ]
+    },
+    {
+      "frases": [
+        "me gustan los videojuegos",
+        "juego videojuegos",
+        "estoy jugando",
+        "mi juego favorito",
+        "juego minecraft",
+        "juego league of legends",
+        "juego valorant",
+        "quiero jugar"
+      ],
+      "respuestas": [
+        "Los videojuegos son un gran escape. ¿Cuál es tu juego favorito para desconectarte?",
+        "¡Qué bueno! Jugar ayuda a despejar la mente. ¿Prefieres juegos de un jugador o con amigos?",
+        "A veces una buena partida es justo lo que se necesita para despejarse. ¿Qué es lo que más te gusta de ese juego?"
+      ]
+    },
+    {
+      "frases": [
+        "me siento culpable",
+        "es mi culpa",
+        "no sirvo para nada",
+        "soy un fracaso",
+        "no valgo nada",
+        "todo lo hago mal",
+        "me odio",
+        "no me quiero"
+      ],
+      "respuestas": [
+        "No eres un fracaso. Los errores son parte de ser humano. No te hables tan feo, mereces el mismo cariño que le darías a un amigo. ¿Qué te hace sentir así?",
+        "A veces nuestra mente nos miente y nos hace creer que no valemos. Pero vales mucho. ¿Qué fue lo que pasó para que te sientas así?",
+        "No estás solo en esto. Todos cometemos errores y nos sentimos mal a veces. No te castigues tanto. ¿Quieres contarme qué pasó?"
+      ]
+    },
+    {
+      "frases": [
+        "manzana"
+      ],
+      "respuestas": [
+        "comida"
+      ]
+    },
+    {
+      "frases": [
+        "canciones"
+      ],
+      "respuestas": [
+        "Entiendo, ¿así que te gusta o te interesa Canciones? Cuéntame un poco más."
+      ]
+    }
+  ],
+  "otras": [
+    "Te leo. Cuéntame un poquito más, sin apuro.",
+    "No estoy seguro de haberte entendido bien. ¿Me lo cuentas con otras palabras?",
+    "Gracias por escribirme. ¿Cómo ha estado tu día en general?",
+    "Aquí estoy para escucharte. Si quieres, podemos hablar de algo más ligero, como tu música o tu comida favorita."
+  ]
+}

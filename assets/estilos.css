@@ -1,8 +1,14 @@
+/* --- ESTILOS BASE DEL CHAT --- */
 .stApp {
     background-color: #ffffff;
 }
 
-header, footer, #MainMenu {
+/* Header transparente para no perder la flechita de la barra lateral */
+header {
+    background-color: transparent !important;
+}
+
+footer, #MainMenu {
     visibility: hidden;
 }
 
@@ -42,7 +48,7 @@ header, footer, #MainMenu {
     max-width: 75%;
     padding: 10px 14px;
     border-radius: 10px;
-    color: #111b21;
+    color: #333333;
     font-size: 15px;
     word-wrap: break-word;
 }
@@ -71,7 +77,7 @@ header, footer, #MainMenu {
 
 [data-testid="stChatInput"] textarea {
     background-color: #ffffff !important;
-    color: #111b21 !important;
+    color: #333333 !important;
     border: none !important;
     box-shadow: none !important;
     outline: none !important;
@@ -85,4 +91,98 @@ header, footer, #MainMenu {
     background-color: #1ea362 !important;
     color: #ffffff !important;
     border-radius: 50% !important;
+}
+
+/* --- BARRA LATERAL --- */
+[data-testid="stSidebar"] {
+    background-color: #f4fbf7 !important; 
+    border-right: 1px solid #d1d7db;
+}
+
+[data-testid="stSidebar"] .stButton > button {
+    background-color: #ffffff !important;
+    color: #1ea362 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background-color: #ffffff !important;
+    color: #1ea362 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* --- DISEÑO DEL PANEL DE ADMINISTRACIÓN --- */
+[data-testid="stAppViewContainer"] {
+    background-color: #ffffff !important;
+}
+
+h1, h2, h3, p, span, label {
+    color: #333333 !important; 
+}
+
+/* --- ARREGLO DE LOS CAMPOS DE TEXTO (INPUTS) --- */
+[data-testid="stTextInput"] > div > div {
+    background-color: #ffffff !important;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+[data-testid="stTextInput"] input {
+    background-color: #ffffff !important;
+    color: #333333 !important;
+}
+
+[data-testid="stTextInput"] input::placeholder {
+    color: #a0a0a0 !important;
+}
+
+/* --- ARREGLO DE LOS SELECTBOX (POR SI ACASO) --- */
+[data-testid="stSelectbox"] > div > div {
+    background-color: #ffffff !important;
+    color: #333333 !important;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+div[data-baseweb="popover"] ul {
+    background-color: #ffffff !important;
+}
+div[data-baseweb="popover"] li {
+    color: #333333 !important;
+    background-color: #ffffff !important;
+}
+div[data-baseweb="popover"] li:hover {
+    background-color: #f0f0f0 !important;
+}
+
+/* --- BOTONES DEL PANEL (VERDE CLARO) --- */
+button[kind="secondary"] {
+    background-color: #e8f5e9 !important; 
+    color: #1ea362 !important;
+    border: none !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+button[kind="secondary"]:hover {
+    background-color: #c8e6c9 !important; 
+    box-shadow: none !important;
+}
+
+/* Botones del panel: Verde claro, sin bordes */
+.stButton > button {
+    background-color: #e8f5e9 !important; 
+    color: #1ea362 !important;
+    border: none !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    width: 100% !important;
+}
+.stButton > button:hover {
+    background-color: #c8e6c9 !important;
+    box-shadow: none !important;
 }
