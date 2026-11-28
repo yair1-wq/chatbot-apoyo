@@ -1,9 +1,6 @@
-/* --- ESTILOS BASE DEL CHAT --- */
 .stApp {
     background-color: #ffffff;
 }
-
-/* Header transparente para no perder la flechita de la barra lateral */
 header {
     background-color: transparent !important;
 }
@@ -92,8 +89,6 @@ footer, #MainMenu {
     color: #ffffff !important;
     border-radius: 50% !important;
 }
-
-/* --- BARRA LATERAL --- */
 [data-testid="stSidebar"] {
     background-color: #f4fbf7 !important; 
     border-right: 1px solid #d1d7db;
@@ -113,8 +108,6 @@ footer, #MainMenu {
     border: none !important;
     box-shadow: none !important;
 }
-
-/* --- DISEÑO DEL PANEL DE ADMINISTRACIÓN --- */
 [data-testid="stAppViewContainer"] {
     background-color: #ffffff !important;
 }
@@ -123,7 +116,6 @@ h1, h2, h3, p, span, label {
     color: #333333 !important; 
 }
 
-/* --- ARREGLO DE LOS CAMPOS DE TEXTO (INPUTS) --- */
 [data-testid="stTextInput"] > div > div {
     background-color: #ffffff !important;
     border: 1px solid #e0e0e0 !important;
@@ -140,7 +132,6 @@ h1, h2, h3, p, span, label {
     color: #a0a0a0 !important;
 }
 
-/* --- ARREGLO DE LOS SELECTBOX (POR SI ACASO) --- */
 [data-testid="stSelectbox"] > div > div {
     background-color: #ffffff !important;
     color: #333333 !important;
@@ -159,8 +150,6 @@ div[data-baseweb="popover"] li {
 div[data-baseweb="popover"] li:hover {
     background-color: #f0f0f0 !important;
 }
-
-/* --- BOTONES DEL PANEL (VERDE CLARO) --- */
 button[kind="secondary"] {
     background-color: #e8f5e9 !important; 
     color: #1ea362 !important;
@@ -172,8 +161,6 @@ button[kind="secondary"]:hover {
     background-color: #c8e6c9 !important; 
     box-shadow: none !important;
 }
-
-/* Botones del panel: Verde claro, sin bordes */
 .stButton > button {
     background-color: #e8f5e9 !important; 
     color: #1ea362 !important;
@@ -185,4 +172,16 @@ button[kind="secondary"]:hover {
 .stButton > button:hover {
     background-color: #c8e6c9 !important;
     box-shadow: none !important;
+}
+[data-testid="stAlert"] {
+    background-color: #ffffff !important;
+    color: #333333 !important;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+[data-testid="stAlert"] p, 
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div {
+    color: #333333 !important;
 }
