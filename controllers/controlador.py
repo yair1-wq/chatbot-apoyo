@@ -2,9 +2,7 @@ import streamlit as st
 import json
 from pathlib import Path
 from models.cerebro import Cerebro
-
 RUTA_HISTORIAL = Path(__file__).parent.parent / "data" / "historial.json"
-
 def cargar_historial():
     if not RUTA_HISTORIAL.exists() or RUTA_HISTORIAL.stat().st_size == 0:
         return {}
@@ -40,10 +38,12 @@ def nuevo_chat():
 
 def enviar(texto):
     st.session_state.chats[st.session_state.chat_actual].append({"quien": "yo", "texto": texto})
+    
     historial_actual = st.session_state.chats[st.session_state.chat_actual]
     respuesta = st.session_state.cerebro.responder(texto, historial_actual)
     
     st.session_state.chats[st.session_state.chat_actual].append({"quien": "bot", "texto": respuesta})
+    
     guardar_historial(st.session_state.chats)
 
 def mensajes():

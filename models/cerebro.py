@@ -78,12 +78,22 @@ class Cerebro:
             if token.pos_ == "ADJ":
                 adjetivo = token.text
 
-        plantillas = [
-            f"Coincido totalmente contigo. {sujeto.capitalize() if sujeto else 'Eso'} es algo de lo que se puede hablar mucho.",
-            f"¡Tienes toda la razón! Es cierto que {sujeto if sujeto else 'eso'} es {adjetivo if adjetivo else 'muy interesante'}. ¿Qué es lo que más te gusta?",
-            f"Estoy de acuerdo. A veces {sujeto if sujeto else 'las cosas'} son {adjetivo if adjetivo else 'así'}. ¿Por qué lo crees?",
-            f"¡Exacto! Yo también pienso que {sujeto if sujeto else 'eso'} es {adjetivo if adjetivo else 'genial'}."
-        ]
+        es_pregunta = texto.strip().endswith("?") or any(p in texto.lower() for p in ["que", "como", "sabes", "conoces", "por que", "quien", "donde"])
+
+        if es_pregunta:
+            plantillas = [
+                "No estoy seguro de saber eso. ¿Podrías explicármelo tú?",
+                "Interesante pregunta. No tengo esa información, ¿me la cuentas?",
+                "No lo sé con certeza. ¿Qué es lo que crees tú?",
+                "Hmm, no estoy seguro. ¿Me das una pista o me lo explicas?"
+            ]
+        else:
+            plantillas = [
+                f"Coincido totalmente contigo. {sujeto.capitalize() if sujeto else 'Eso'} es algo de lo que se puede hablar mucho.",
+                f"¡Tienes toda la razón! Es cierto que {sujeto if sujeto else 'eso'} es {adjetivo if adjetivo else 'muy interesante'}. ¿Qué es lo que más te gusta?",
+                f"Estoy de acuerdo. A veces {sujeto if sujeto else 'las cosas'} son {adjetivo if adjetivo else 'así'}. ¿Por qué lo crees?",
+                f"¡Exacto! Yo también pienso que {sujeto if sujeto else 'eso'} es {adjetivo if adjetivo else 'genial'}."
+            ]
         
         return random.choice(plantillas)
 
@@ -123,6 +133,7 @@ class Cerebro:
             if palabra in texto_lower:
                 enviar_alerta_crisis(texto)
                 return random.choice(RESPUESTAS_CRISIS)
+                
         palabras_texto = texto_lower.split()
         for i, frase_json in enumerate(self.frases):
             if any(palabra in frase_json.split() for palabra in palabras_texto if len(palabra) > 3):
