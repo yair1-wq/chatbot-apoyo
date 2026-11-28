@@ -4,12 +4,14 @@ from pathlib import Path
 import spacy
 from sklearn.metrics.pairwise import cosine_similarity
 from models.seguridad import enviar_alerta_crisis
+
 nlp = spacy.load("es_core_news_sm")
 RUTA = Path(__file__).parent.parent / "data" / "conocimiento_bot.json"
 RUTA_DESC = Path(__file__).parent.parent / "data" / "desconocidos.json"
 MINIMO = 0.75 
+
 PALABRAS_CRISIS = [
-    "suicid", "mat", "morir", "morir", "autolesion", "cort", "daño", 
+    "suicid", "mat", "morir", "autolesion", "cort", "daño", 
     "desaparec", "quitarme", "acabar", "sangre", "muerte"
 ]
 
@@ -25,6 +27,7 @@ class Cerebro:
     def __init__(self):
         self.cargar_conocimiento()
         self.ultima_respuesta = ""
+        self.concepto_pendiente = None
         self.reparar_desconocidos()
 
     def cargar_conocimiento(self):
@@ -67,36 +70,6 @@ class Cerebro:
         self.ultima_respuesta = respuesta_elegida
         return respuesta_elegida
 
-    def generar_respuesta_afirmativa(self, texto):
-        doc = nlp(texto)
-        sujeto = ""
-        adjetivo = ""
-        
-        for token in doc:
-            if token.dep_ in ["nsubj", "nsubjpass"]:
-                sujeto = token.text
-            if token.pos_ == "ADJ":
-                adjetivo = token.text
-
-        es_pregunta = texto.strip().endswith("?") or any(p in texto.lower() for p in ["que", "como", "sabes", "conoces", "por que", "quien", "donde"])
-
-        if es_pregunta:
-            plantillas = [
-                "No estoy seguro de saber eso. ¿Podrías explicármelo tú?",
-                "Interesante pregunta. No tengo esa información, ¿me la cuentas?",
-                "No lo sé con certeza. ¿Qué es lo que crees tú?",
-                "Hmm, no estoy seguro. ¿Me das una pista o me lo explicas?"
-            ]
-        else:
-            plantillas = [
-                f"Coincido totalmente contigo. {sujeto.capitalize() if sujeto else 'Eso'} es algo de lo que se puede hablar mucho.",
-                f"¡Tienes toda la razón! Es cierto que {sujeto if sujeto else 'eso'} es {adjetivo if adjetivo else 'muy interesante'}. ¿Qué es lo que más te gusta?",
-                f"Estoy de acuerdo. A veces {sujeto if sujeto else 'las cosas'} son {adjetivo if adjetivo else 'así'}. ¿Por qué lo crees?",
-                f"¡Exacto! Yo también pienso que {sujeto if sujeto else 'eso'} es {adjetivo if adjetivo else 'genial'}."
-            ]
-        
-        return random.choice(plantillas)
-
     def guardar_desconocido(self, texto):
         if not RUTA_DESC.exists():
             with open(RUTA_DESC, "w", encoding="utf-8") as f:
@@ -114,13 +87,11 @@ class Cerebro:
             if not palabras_clave:
                 palabras_clave = [p.lower() for p in texto.split() if len(p) > 3]
             
-            respuesta_propuesta = self.generar_respuesta_afirmativa(texto)
-
             registro = {
                 "frase_original": texto,
                 "palabras_clave": palabras_clave,
                 "contexto": texto,
-                "respuesta_propuesta": respuesta_propuesta
+                "respuesta_propuesta": "No estoy seguro de saber eso. ¿Podrías explicármelo tú?" # Mantenemos una respuesta simple
             }
             desconocidos.append(registro)
             
@@ -133,13 +104,45 @@ class Cerebro:
             if palabra in texto_lower:
                 enviar_alerta_crisis(texto)
                 return random.choice(RESPUESTAS_CRISIS)
-                
+
+        if self.concepto_pendiente:
+            with open(RUTA, "r", encoding="utf-8") as f:
+                datos = json.load(f)
+            
+            nuevo_tema = {
+                "frases": [self.concepto_pendiente],
+                "respuestas": [f"{texto}"] 
+            }
+            datos["temas"].append(nuevo_tema)
+            
+            with open(RUTA, "w", encoding="utf-8") as f:
+                json.dump(datos, f, ensure_ascii=False, indent=2)
+            
+            self.cargar_conocimiento() 
+            concepto_guardado = self.concepto_pendiente
+            self.concepto_pendiente = None 
+            
+            return f"¡Gracias! Ahora ya sé que {concepto_guardado} es lo que me contaste. ¿Hay algo más que quieras saber?"
+        import re
+        patrones = [r"sabes lo que es (.*)", r"que es (.*)", r"conoces (.*)", r"sabes que es (.*)"]
+        for patron in patrones:
+            match = re.search(patron, texto_lower)
+            if match:
+                concepto = match.group(1).strip().replace("?", "")
+                tema, puntos = self.buscar(concepto)
+
+                if puntos < MINIMO:
+                    self.concepto_pendiente = concepto 
+                    self.guardar_desconocido(texto)   
+                    return f"No estoy seguro de qué es {concepto}. ¿Podrías explicármelo?"
+                else:
+                    return self.obtener_respuesta_aleatoria(self.temas[tema]["respuestas"])
+
         palabras_texto = texto_lower.split()
         for i, frase_json in enumerate(self.frases):
             if any(palabra in frase_json.split() for palabra in palabras_texto if len(palabra) > 3):
                 tema = self.etiquetas[i]
                 return self.obtener_respuesta_aleatoria(self.temas[tema]["respuestas"])
-
         contexto_reciente = ""
         if len(historial) >= 2:
             mensajes_usuario = [m["texto"] for m in historial if m["quien"] == "yo"]
