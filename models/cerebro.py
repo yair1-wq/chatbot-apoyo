@@ -7,7 +7,7 @@ from models.seguridad import enviar_alerta_crisis
 nlp = spacy.load("es_core_news_sm")
 RUTA = Path(__file__).parent.parent / "data" / "conocimiento_bot.json"
 RUTA_DESC = Path(__file__).parent.parent / "data" / "desconocidos.json"
-MINIMO = 0.55 
+MINIMO = 0.75 
 PALABRAS_CRISIS = [
     "suicid", "mat", "morir", "morir", "autolesion", "cort", "daño", 
     "desaparec", "quitarme", "acabar", "sangre", "muerte"
