@@ -6,7 +6,7 @@ st.set_page_config(page_title="Espacio de Apoyo", layout="centered")
 estilos()
 iniciar()
 sidebar()
-titulo("Espacio de Apoyo")
+titulo("Bot-apoyo")
 col_ubi, _ = st.columns([1, 3])
 with col_ubi:
     st.markdown("**Compartir ubicación:**")
